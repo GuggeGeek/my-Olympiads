@@ -1,0 +1,1 @@
+today, 04.12.26, I wrote to the All-Russian. the Olympiad of schoolchildren in computer science, the municipal stage of programming. The result is bad, 100/500. I hope to show a better result at this Olympiad next year.
